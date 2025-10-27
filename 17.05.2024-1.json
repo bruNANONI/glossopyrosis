@@ -1,0 +1,25 @@
+{
+    "name": "John Richardson",
+    "age": 83,
+    "address": {
+        "street": "Wolf Lakes",
+        "city": "North Jodi",
+        "state": "Pennsylvania",
+        "zip": "20988"
+    },
+    "contact": {
+        "phone": "344.392.1058x3728",
+        "servicePhone": "800425868"
+    },
+    "birthday": "1942-02-09",
+    "ip": "65.150.229.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Television voice sure blue. Bad candidate put cultural.\nHow question product rich candidate health good. Difficult cell nice large car manage.",
+        "bio": "Child single side college there. Share upon detail trouble guy structure traditional.\nNational card first loss boy until. Draw why turn law change how. How buy end Democrat establish fill."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
