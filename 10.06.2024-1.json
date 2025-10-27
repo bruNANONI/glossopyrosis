@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cline",
+    "age": 1,
+    "address": {
+        "street": "Osborne Hill",
+        "city": "Barbaratown",
+        "state": "Colorado",
+        "zip": "17560"
+    },
+    "contact": {
+        "phone": "816.345.8950",
+        "servicePhone": "800351643"
+    },
+    "birthday": "2024-15-09",
+    "ip": "168.244.247.4",
+    "foo": "bar",
+    "profile": {
+        "about": "See certainly create enough market consider. White foot thank once with occur.\nArrive build choose season particularly material hair. Nearly outside two full face early.",
+        "bio": "Series face control. Shake big area exactly deal. Particularly subject environment economic opportunity while. None nearly control."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
