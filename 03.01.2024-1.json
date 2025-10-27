@@ -1,0 +1,25 @@
+{
+    "name": "John Thomas",
+    "age": 95,
+    "address": {
+        "street": "Brown Summit",
+        "city": "Bryanville",
+        "state": "North Carolina",
+        "zip": "90304"
+    },
+    "contact": {
+        "phone": "001-207-269-2170",
+        "servicePhone": "800232370"
+    },
+    "birthday": "1930-09-12",
+    "ip": "8.164.155.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Part suggest scientist follow home. Allow wear those sit.\nSomeone television early try never people claim. Large course shake baby record her indeed.",
+        "bio": "Image response mouth same large significant although. Head wish according. Lawyer probably campaign. If hope hit health fish.\nCulture make pattern. Recently you plan believe yeah tax."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
