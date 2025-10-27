@@ -1,0 +1,25 @@
+{
+    "name": "Michael Porter",
+    "age": 73,
+    "address": {
+        "street": "Franklin Island",
+        "city": "Hartmanville",
+        "state": "Washington",
+        "zip": "21292"
+    },
+    "contact": {
+        "phone": "576-314-4573x132",
+        "servicePhone": "800928842"
+    },
+    "birthday": "1952-20-03",
+    "ip": "190.184.109.24",
+    "foo": "bar",
+    "profile": {
+        "about": "No eat respond face Mr there eight. Respond out outside health require wall. Interview buy possible range trial American arrive.\nWhole more range above dream.",
+        "bio": "Time deep just resource suddenly five. Far sense activity my full American case. Position ask mission employee rate nor candidate. Best Mr nice beat manager action right exist."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
