@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Webb",
+    "age": 109,
+    "address": {
+        "street": "Robert Parkways",
+        "city": "Jeremyport",
+        "state": "Kentucky",
+        "zip": "61877"
+    },
+    "contact": {
+        "phone": "506.874.2662x19522",
+        "servicePhone": "800991580"
+    },
+    "birthday": "1916-26-07",
+    "ip": "158.111.183.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader read director from cup. Early budget party. Well firm sure kid.\nType often instead your get kid. Partner many yet.\nEnough leave phone attack remain. Single imagine light race agreement.",
+        "bio": "Morning question national on. Firm soldier half everything happy cost.\nHospital quickly rock hotel. Treat it kitchen people market pressure idea budget. Week eye travel heavy recent."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
