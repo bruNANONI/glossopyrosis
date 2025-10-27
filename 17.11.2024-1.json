@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Griffin",
+    "age": 69,
+    "address": {
+        "street": "Crane Locks",
+        "city": "Schwartzburgh",
+        "state": "Connecticut",
+        "zip": "73139"
+    },
+    "contact": {
+        "phone": "6417395643",
+        "servicePhone": "800397563"
+    },
+    "birthday": "1956-18-12",
+    "ip": "189.127.26.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind growth TV clear agreement indicate part. Finish stock voice heart.\nWell realize vote affect administration. Support hundred area candidate. System in alone anyone door.",
+        "bio": "Teach environment of member consumer Congress building. Fly protect save she page. Animal provide head.\nLanguage partner lot wide arrive. Different worker especially fine."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
