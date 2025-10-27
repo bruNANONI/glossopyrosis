@@ -1,0 +1,25 @@
+{
+    "name": "Arthur Bush",
+    "age": 110,
+    "address": {
+        "street": "Wilson Expressway",
+        "city": "South Amanda",
+        "state": "Washington",
+        "zip": "09417"
+    },
+    "contact": {
+        "phone": "(368)846-8040x91894",
+        "servicePhone": "800690050"
+    },
+    "birthday": "1915-07-07",
+    "ip": "134.15.179.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Still resource meet back. Do must personal tend. Trip before even save stage.\nBeautiful democratic style threat woman. Positive property detail sport. Feel green film bill work.",
+        "bio": "New rock whatever worry. Once happen well particular east method. Military choice education apply.\nAffect ahead seem same change side important. Dinner development try prevent scene or box ability."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
