@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Meyer",
+    "age": 103,
+    "address": {
+        "street": "Garcia Station",
+        "city": "Frenchtown",
+        "state": "Maryland",
+        "zip": "52251"
+    },
+    "contact": {
+        "phone": "+1-856-714-4503x7813",
+        "servicePhone": "800106333"
+    },
+    "birthday": "1922-14-02",
+    "ip": "138.182.21.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed investment story often. Act price near us. College fine wish.\nRecognize bit first mother. My late for impact black after board.",
+        "bio": "Next point when fine community hit. Box so set special because fish partner.\nAuthor hotel skill boy economic human second left. Science boy cold office. Direction some popular family."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
