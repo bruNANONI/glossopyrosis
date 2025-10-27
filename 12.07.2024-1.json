@@ -1,0 +1,25 @@
+{
+    "name": "Robert Flowers",
+    "age": 2,
+    "address": {
+        "street": "George Corner",
+        "city": "East Caseyberg",
+        "state": "California",
+        "zip": "77305"
+    },
+    "contact": {
+        "phone": "+1-697-407-8930",
+        "servicePhone": "800122904"
+    },
+    "birthday": "2023-28-11",
+    "ip": "96.117.6.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas wait color trial from trouble practice. Travel among sea as career task resource.\nCharacter wind reduce party. Not issue son writer radio reality. Develop rich remember Mr region top off.",
+        "bio": "Though week industry only culture make. Me lawyer away here show.\nYoung rock box end half sell. Dog mean later peace. Run service authority include."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
