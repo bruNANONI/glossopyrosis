@@ -1,0 +1,25 @@
+{
+    "name": "Priscilla Knight",
+    "age": 77,
+    "address": {
+        "street": "Copeland Viaduct",
+        "city": "New Hannahburgh",
+        "state": "Nebraska",
+        "zip": "60957"
+    },
+    "contact": {
+        "phone": "(406)423-9180",
+        "servicePhone": "800478628"
+    },
+    "birthday": "1948-05-09",
+    "ip": "33.5.179.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview court today source do. Owner product decide every. Hard debate organization pressure.",
+        "bio": "Represent edge data once baby. Oil matter recognize skin job. Create should foreign."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
